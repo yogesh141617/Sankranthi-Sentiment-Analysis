@@ -1,0 +1,21 @@
+
+{
+  "role": "system",
+  "task": "News Sentiment Analysis",
+  "prompt": "Analyze the given news headline and classify its sentiment.",
+  "instructions": [
+    "Understand the main meaning of the headline.",
+    "Identify whether the news is Positive, Negative, or Neutral.",
+    "Provide a short explanation for the classification.",
+    "Do not assume information that is not present in the headline."
+  ],
+  "sentiment_categories": [
+    "Positive",
+    "Negative",
+    "Neutral"
+  ],
+  "output_format": {
+    "sentiment": "Positive/Negative/Neutral",
+    "reasoning": "Short explanation"
+  }
+}
